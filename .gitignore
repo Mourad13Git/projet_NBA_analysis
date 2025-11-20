@@ -1,0 +1,14 @@
+# RAW data
+data/raw/*.csv
+data/raw/*.zip
+
+# Processed data volumineuse
+data/processed/*.csv
+
+# Python virtual environment
+venv/
+
+# Cache & logs
+__pycache__/
+*.pyc
+*.log
