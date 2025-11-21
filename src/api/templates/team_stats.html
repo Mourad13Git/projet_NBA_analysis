@@ -1,0 +1,33 @@
+<!-- team_stats.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Team Stats</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+
+</head>
+<body>
+    <h1>NBA Team Stats</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Season</th>
+                <th>PTS/Game</th>
+                <th>REB/Game</th>
+                <th>AST/Game</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in team_data %}
+            <tr>
+                <td>{{ row.season_id }}</td>
+                <td>{{ "%.2f"|format(row.pts_pg) }}</td>
+                <td>{{ "%.2f"|format(row.reb_pg) }}</td>
+                <td>{{ "%.2f"|format(row.ast_pg) }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
